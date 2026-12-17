@@ -1,0 +1,5 @@
+# advcopy extension
+comment = 'advcopy - stream PostgreSQL tables and queries to/from S3 or SSH (Pure SQL/PLpgSQL)'
+default_version = '0.1.0'
+relocatable = false
+schema = advcopy
